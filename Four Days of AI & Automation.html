@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Four Days of AI & Automation</title>
+<meta name="claude:search" content="A training report on four days of AI and automation, from 21 to 24 December 2026. Readers follow a linked day-by-day path covering AI agents, RAG, n8n, MCP and evaluation, then tools and learnings.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5fb;--card:#fff;--ink:#14183a;--mut:#4d5273;--acc:#3b35c4;--hot:#f2a81d;--line:#d5d9ea;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#12142a;--card:#1b1e3b;--ink:#eceefb;--mut:#b4b8d8;--acc:#a7a3ff;--line:#343861}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#12142a;--card:#1b1e3b;--ink:#eceefb;--mut:#b4b8d8;--acc:#a7a3ff;--line:#343861}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.65 "Source Sans 3",system-ui,sans-serif}
+main,header,footer{max-width:46rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.4rem,8vw,4.2rem);margin:3.5rem 0 .75rem;letter-spacing:-.02em}
+h2{font-size:1.7rem;margin:3.5rem 0 1rem}
+h3{font-size:1.1rem;margin:1.5rem 0 .25rem}
+.sub{font-size:1.25rem;color:var(--mut);margin:0}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin:2.5rem 0}
+nav a{position:relative;background:var(--card);border:2px solid var(--line);border-radius:.6rem;padding:.7rem .4rem;text-align:center;color:var(--ink);text-decoration:none;font-weight:600;line-height:1.3}
+nav a:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:calc(1.25rem + 4px);height:3px;background:var(--hot)}
+nav a:hover,nav a:focus-visible{border-color:var(--acc);outline:none}
+nav small{display:block;font-weight:400;color:var(--mut)}
+.days{border-left:3px solid var(--hot);padding-left:1.5rem;margin-top:3rem}
+.days section{position:relative;padding-bottom:1rem}
+.days section::before{content:"";position:absolute;left:calc(-1.5rem - 10px);top:.45rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.days h2{margin-top:0}
+.key{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.8rem 0;color:var(--acc);font-weight:600;margin-bottom:2.5rem}
+dl{margin:0}dl div{display:grid;grid-template-columns:12rem 1fr;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0}
+footer{margin-top:3rem;padding-top:1.5rem;padding-bottom:3rem;border-top:3px solid var(--hot)}
+@media(max-width:34rem){nav{grid-template-columns:1fr 1fr}nav a:nth-child(2)::after{display:none}dl div{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<header>
+<h1>Four Days of AI &amp; Automation: From Concepts to Practical Implementation</h1>
+<p class="sub">A hands-on learning journey, 21 December – 24 December 2026</p>
+<nav aria-label="Training days">
+<a href="#day1">Day 1<small>Foundations</small></a>
+<a href="#day2">Day 2<small>Automation</small></a>
+<a href="#day3">Day 3<small>Local AI</small></a>
+<a href="#day4">Day 4<small>Evaluation</small></a>
+</nav>
+</header>
+<main>
+<h2>Introduction</h2>
+<p>Artificial Intelligence is evolving beyond simple question-and-answer systems into intelligent agents capable of reasoning, interacting with tools, retrieving information, and automating real-world tasks.</p>
+<p>As part of the four-day AI and Automation training conducted from 21 December to 24 December 2026, I explored various AI technologies, automation platforms, integration techniques, and multi-agent architectures.</p>
+<p>This training provided an opportunity to understand not only how these technologies work individually but also how they can be combined to develop practical AI-powered solutions.</p>
+
+<div class="days">
+<section id="day1">
+<h2>Day 1 – Understanding the Foundations of AI</h2>
+<p>The first day focused on understanding the fundamental concepts behind modern Artificial Intelligence.</p>
+<h3>Topics explored</h3>
+<ul><li>Artificial Intelligence and Machine Learning fundamentals.</li><li>Generative AI and Large Language Models (LLMs).</li><li>AI Agents and Agentic AI.</li><li>Retrieval-Augmented Generation (RAG).</li><li>Transformer architecture and its role in modern AI systems.</li></ul>
+<h3>Key learning</h3>
+<p>I understood the difference between traditional AI applications, Generative AI systems, and autonomous AI agents. I also explored how RAG improves AI responses by connecting language models with external knowledge sources.</p>
+<p class="key">Key takeaway: Understanding the architecture and capabilities of AI systems is essential before building intelligent applications.</p>
+</section>
+<section id="day2">
+<h2>Day 2 – Connecting AI with Automation</h2>
+<p>The second day introduced the integration of AI systems with external services and automation platforms.</p>
+<h3>Topics explored</h3>
+<ul><li>API fundamentals and integration.</li><li>Model Context Protocol (MCP).</li><li>Workflow automation using n8n.</li><li>Email automation and webhook integration.</li><li>AI agent memory management.</li></ul>
+<h3>Practical learning</h3>
+<p>I explored how n8n can connect different applications and AI models through automated workflows.</p>
+<p>I also learned how APIs and MCP enable AI agents to interact with external tools and services. Memory management introduced the concept of maintaining context across interactions.</p>
+<p class="key">Key takeaway: AI becomes more useful when it can connect with external tools, access information, and execute structured workflows.</p>
+</section>
+<section id="day3">
+<h2>Day 3 – Exploring Local AI and Intelligent Knowledge Retrieval</h2>
+<p>The third day focused on local AI environments, advanced retrieval techniques, and tool integrations.</p>
+<h3>Topics explored</h3>
+<ul><li>Ollama for running local AI models.</li><li>OpenClaw and AI agent environments.</li><li>Agentic RAG.</li><li>Vector databases and semantic search.</li><li>GitHub MCP integration.</li><li>AI tool integrations.</li></ul>
+<h3>Key learning</h3>
+<p>I explored how vector databases help store and retrieve information based on semantic similarity rather than only exact keyword matching.</p>
+<p>I also learned about local AI execution and how MCP integrations can extend an AI agent’s capabilities by connecting it with external resources.</p>
+<p class="key">Key takeaway: Intelligent retrieval and tool connectivity help build more context-aware and capable AI applications.</p>
+</section>
+<section id="day4">
+<h2>Day 4 – Building and Evaluating Advanced AI Systems</h2>
+<p>The final day focused on advanced AI development, multi-agent collaboration, and workflow evaluation.</p>
+<h3>Topics explored</h3>
+<ul><li>Custom MCP server development.</li><li>Collaborative multi-agent workflows.</li><li>Langfuse for LLM observability and tracing.</li><li>Promptfoo for prompt testing and evaluation.</li><li>AI workflow monitoring and evaluation techniques.</li></ul>
+<h3>Practical implementation</h3>
+<p>I explored the development of custom MCP servers and learned how multiple AI agents can collaborate by handling different responsibilities within a workflow.</p>
+<p>I also explored the importance of evaluating AI outputs, tracking model interactions, and identifying issues in AI-powered applications.</p>
+<p class="key">Key takeaway: Building an AI workflow is only one part of development; testing, monitoring, and evaluating its reliability are equally important.</p>
+</section>
+</div>
+
+<h2>Practical work and technical exploration</h2>
+<p>Throughout the training, I worked on understanding how AI agents, automation platforms, external tools, and MCP integrations can work together.</p>
+<p>One of my practical explorations involved developing a <strong>College Research and Innovation Intelligence Platform</strong> using n8n.</p>
+<p>The workflow explored collaborative AI agents, research-related information retrieval, and structured research analysis.</p>
+
+<h2>Technologies and tools explored</h2>
+<dl>
+<div><dt>AI models</dt><dd>Google Gemini, Claude, DeepSeek</dd></div>
+<div><dt>Automation</dt><dd>n8n</dd></div>
+<div><dt>Integration</dt><dd>APIs, MCP, Webhooks</dd></div>
+<div><dt>AI infrastructure</dt><dd>Ollama, OpenClaw</dd></div>
+<div><dt>Knowledge retrieval</dt><dd>RAG, Vector Databases</dd></div>
+<div><dt>AI evaluation</dt><dd>Promptfoo, Langfuse</dd></div>
+<div><dt>Development</dt><dd>GitHub, Custom MCP Servers</dd></div>
+</dl>
+
+<h2>Major learnings</h2>
+<p>This four-day experience helped me understand several important aspects of AI development:</p>
+<ol><li>How AI agents can reason and interact with external tools.</li><li>How MCP provides a standardized approach to connecting AI models with tools and resources.</li><li>How n8n simplifies complex workflow automation.</li><li>How RAG and vector databases improve information retrieval.</li><li>How multiple AI agents can collaborate on complex tasks.</li><li>Why evaluation, monitoring, and testing are essential for reliable AI applications.</li></ol>
+
+<h2>Conclusion</h2>
+<p>The four-day AI and Automation training was a valuable opportunity to explore the practical side of modern AI technologies.</p>
+<p>Rather than viewing AI as just a conversational tool, I gained a broader understanding of how intelligent agents, APIs, MCP servers, memory systems, and automation workflows can be integrated to solve practical problems.</p>
+<p>This experience has motivated me to continue experimenting with AI technologies, developing intelligent applications, and strengthening my skills in AI engineering and automation.</p>
+<p><strong>Learning is more meaningful when concepts are transformed into practical implementations.</strong></p>
+</main>
+<footer>
+<strong>Gowshika S</strong><br>
+Department of Artificial Intelligence and Data Science<br>
+Training duration: 21 December – 24 December 2026
+</footer>
+</body>
+</html>
